@@ -7,33 +7,33 @@ export function StreetRentalSectionEs() {
   const features = [
     {
       icon: Calendar,
-      title: "Reservas Instantáneas",
-      description: "Los clientes reservan directamente en tu sitio web con confirmación en tiempo real",
+      title: "Reservas, disponibilidad y precios",
+      description: "Conecta las reservas con la disponibilidad de la flota y los precios.",
     },
     {
       icon: CreditCard,
-      title: "Pagos Integrados",
-      description: "Stripe, Square, PayPal — procesamiento de pagos seguro y automatizado",
+      title: "Pagos y depósitos",
+      description: "Organiza los pagos y depósitos de seguridad dentro del proceso de renta.",
     },
     {
       icon: MapPin,
-      title: "SEO Local",
-      description: "Optimizado para búsquedas de 'renta de jeeps cerca de mí' en tu mercado",
+      title: "Renta tradicional o sin contacto",
+      description: "Apoya procesos tradicionales, sin contacto y de autoservicio Scan & Go.",
     },
     {
       icon: Shield,
-      title: "Documentos Digitales",
-      description: "Contratos electrónicos, verificación de licencias y firma digital de documentos",
+      title: "Check-in digital",
+      description: "Incluye el check-in digital como parte del recorrido de renta.",
     },
     {
       icon: Clock,
-      title: "Recordatorios Automáticos",
-      description: "SMS y email automatizados para confirmaciones, recordatorios y seguimientos",
+      title: "Comunicación con clientes",
+      description: "Coordina mensajes y actualizaciones durante el proceso de renta.",
     },
     {
       icon: Smartphone,
-      title: "Optimizado para Móvil",
-      description: "Experiencia de reserva perfecta en cualquier dispositivo",
+      title: "Acceso a vehículos",
+      description: "Conecta opciones de acceso remoto y de autoservicio según la operación.",
     },
   ];
 
@@ -49,10 +49,10 @@ export function StreetRentalSectionEs() {
               Street Rental
             </h2>
             <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-              Software completo de gestión de rentas construido para operadores independientes. Sitio web, reservas, pagos, contratos y automatización — todo en una sola plataforma.
+              Un sistema operativo de renta diseñado desde el inicio con IA, creado para empresas independientes de renta de vehículos. Conecta reservas, disponibilidad de flota, precios, pagos, depósitos de seguridad, check-in digital, comunicación con clientes y acceso a vehículos.
             </p>
             <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-              Específicamente diseñado para negocios de renta de car, Jeep, exotic, van, golf cart y ATV que manejan operaciones locales y quieren el nivel de tecnología de las empresas grandes.
+              Permite organizar operaciones tradicionales, sin contacto y de autoservicio Scan & Go, según el modelo de cada operador.
             </p>
             <Button
               size="lg"

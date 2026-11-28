@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export function CaseStudySection() {
   const architecture = [
-    "16 VEHICLES",
+    "OPERATING EXPERIENCE",
     "DIRECT BOOKING",
     "AVAILABILITY & PRICING",
     "PAYMENTS & DEPOSITS",
@@ -54,7 +54,7 @@ export function CaseStudySection() {
               </span>
             </div>
             <div className="text-xs sm:text-sm text-muted-foreground font-mono">
-              16 VEHICLES
+              MULTI-VEHICLE FLEET
             </div>
           </div>
 

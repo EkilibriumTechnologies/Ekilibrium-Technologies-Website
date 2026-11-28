@@ -4,18 +4,18 @@ export function WhyEkilibriumSectionEs() {
   const reasons = [
     {
       icon: Target,
-      title: "Enfoque en la Industria",
-      description: "Construimos exclusivamente para operaciones de renta de vehículos. No software genérico adaptado — todo está diseñado específicamente para tu negocio.",
+      title: "Experiencia operativa",
+      description: "Nuestra tecnología se nutre de la experiencia práctica en operaciones reales de renta de vehículos.",
     },
     {
       icon: Code,
-      title: "Soluciones Personalizadas",
-      description: "No cajas cerradas. Construimos software que se ajusta a tu operación, no te forzamos a adaptar tu negocio a plantillas genéricas.",
+      title: "Integración primero",
+      description: "Integramos y ampliamos los sistemas existentes cuando funcionan, en vez de reemplazarlos sin necesidad.",
     },
     {
       icon: Headphones,
-      title: "Soporte Directo",
-      description: "Hablas directamente con los desarrolladores que construyeron tu sistema. Sin tickets de soporte de múltiples niveles, sin centros de llamadas.",
+      title: "Desarrollo a la medida",
+      description: "Cuando las plataformas existentes no responden al modelo operativo, desarrollamos software para ese flujo de trabajo.",
     },
   ];
 
@@ -24,10 +24,10 @@ export function WhyEkilibriumSectionEs() {
       <div className="container">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
-            Por Qué Ekilibrium
+            Operamos. Integramos. Construimos.
           </h2>
           <p className="text-lg text-muted-foreground">
-            Ekilibrium diseña automatización e implementaciones para operadores independientes. Street Rental es el producto SaaS aparte para la operación de renta.
+            Nuestra tecnología nace de la experiencia real en operaciones de renta: integramos los sistemas que funcionan y desarrollamos software a la medida cuando hace falta. Street Rental es nuestro producto SaaS para operadores independientes.
           </p>
         </div>
 

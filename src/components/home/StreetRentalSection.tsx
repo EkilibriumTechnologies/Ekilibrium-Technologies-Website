@@ -53,7 +53,7 @@ export function StreetRentalSection() {
             </h2>
 
             <p className="text-lg md:text-xl font-medium text-primary-foreground/90">
-              A rental operating platform built for independent vehicle rental companies.
+              An AI-native rental operating system built for independent vehicle rental companies. It connects reservations, fleet availability, pricing, payments, security deposits, digital check-in, customer communication, and vehicle access.
             </p>
 
             <div className="border-l-4 border-accent pl-6">
