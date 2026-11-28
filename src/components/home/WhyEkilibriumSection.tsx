@@ -10,17 +10,17 @@ export function WhyEkilibriumSection() {
     {
       icon: Wrench,
       title: "Operator Perspective",
-      description: "Technology is designed around actual rental operating problems from hands-on experience.",
+      description: "Our technology is informed by real rental operations and hands-on operator experience.",
     },
     {
       icon: LinkIcon,
       title: "Integration-First",
-      description: "Existing systems can be connected instead of replacing everything unnecessarily.",
+      description: "We integrate and extend existing systems when they work, rather than replacing them unnecessarily.",
     },
     {
       icon: Code,
       title: "Build When Necessary",
-      description: "When existing rental software cannot solve a workflow, Ekilibrium can create specialized technology.",
+      description: "When existing platforms cannot support the operating model, we build custom software for the workflow.",
     },
   ];
 
@@ -29,7 +29,7 @@ export function WhyEkilibriumSection() {
       <div className="container">
         <div className="max-w-3xl mx-auto text-center mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-primary mb-6">
-            Rental Technology From an Operator's Perspective.
+            We Operate. We Integrate. We Build.
           </h2>
         </div>
 

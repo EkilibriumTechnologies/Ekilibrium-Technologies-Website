@@ -6,26 +6,26 @@ export function AISectionEs() {
     {
       icon: MessageSquare,
       title: "Asistente de Reservas",
-      description: "Responde preguntas sobre disponibilidad, precios y políticas 24/7. Califica leads y escala consultas complejas.",
-      capability: "Lenguaje Natural + Base de Conocimiento",
+      description: "Apoya con preguntas sobre disponibilidad, precios y políticas, y canaliza las consultas complejas al equipo.",
+      capability: "Políticas y base de conocimiento",
     },
     {
       icon: Calendar,
       title: "Coordinador de Agenda",
-      description: "Gestiona horarios de recogida/devolución, envía recordatorios y maneja solicitudes de cambio.",
-      capability: "Automatización de Calendario",
+      description: "Apoya la coordinación de recogidas y devoluciones, los recordatorios y las solicitudes de cambio.",
+      capability: "Coordinación de tareas",
     },
     {
       icon: Users,
       title: "Especialista en Clientes",
-      description: "Seguimiento post-renta, solicitudes de reseñas y manejo de problemas comunes de servicio.",
-      capability: "CRM Conversacional",
+      description: "Apoya el seguimiento después de la renta y las consultas comunes de servicio; escala los casos que requieren criterio del equipo.",
+      capability: "Atención y seguimiento",
     },
     {
       icon: TrendingUp,
       title: "Analista de Operaciones",
-      description: "Monitorea métricas de flota, identifica problemas de ingresos y sugiere ajustes operativos.",
-      capability: "Análisis Predictivo",
+      description: "Ayuda a revisar información de flota y operación para identificar asuntos que el equipo puede evaluar.",
+      capability: "Apoyo para decisiones operativas",
     },
   ];
 
@@ -34,10 +34,10 @@ export function AISectionEs() {
       <div className="container px-4 sm:px-6">
         <div className="max-w-3xl mx-auto text-center mb-12 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-primary mb-4 md:mb-6">
-            Agentes de IA para Rentas
+            IA basada en tu operación de renta.
           </h2>
           <p className="text-base md:text-lg text-muted-foreground">
-            Agentes de IA especializados que manejan tareas operativas de rutina, permitiéndote concentrarte en hacer crecer tu negocio.
+            Ekilibrium desarrolla asistentes de IA que pueden trabajar con tus políticas, disponibilidad de flota, precios, reservas y flujos operativos, con acciones controladas y escalamiento a una persona cuando se requiere criterio del operador.
           </p>
         </div>
 
@@ -64,7 +64,7 @@ export function AISectionEs() {
           <div className="max-w-3xl mx-auto text-center">
             <h3 className="text-lg sm:text-xl md:text-2xl font-semibold text-foreground mb-3 md:mb-4">Operaciones Aumentadas por IA</h3>
             <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-              No estamos reemplazando tu equipo — estamos aumentándolo. Los agentes de IA manejan tareas repetitivas de alto volumen mientras tu personal se enfoca en experiencias excepcionales para los clientes y decisiones estratégicas de negocio.
+              La IA apoya al equipo con tareas repetitivas; las excepciones y decisiones que requieren criterio del operador se escalan a una persona.
             </p>
           </div>
         </div>

@@ -24,15 +24,15 @@ export function AboutSectionEs() {
 
           <div className="space-y-6 text-muted-foreground leading-relaxed">
             <p>
-              Ekilibrium Technologies se fundó para atender los desafíos operativos de las empresas independientes de renta de vehículos.
+              Ekilibrium Technologies desarrolla e implementa tecnología para las operaciones modernas de renta.
             </p>
 
             <p>
-              El enfoque combina experiencia en gestión de producto, conocimiento de operaciones y experiencia práctica en la industria de renta para construir tecnología que resuelve problemas reales de operación.
+              Nuestro trabajo reúne más de 15 años de experiencia en tecnología y producto con gestión de producto, operaciones de negocio y experiencia práctica en operaciones de renta. Abarca plataformas en la nube, automatización con IA, tecnología de vehículos conectados y desarrollo de SaaS vertical.
             </p>
 
             <p>
-              En lugar de obligar a los operadores a reemplazar sistemas que ya funcionan, Ekilibrium se concentra en integraciones, automatización y desarrollo a medida donde el software de renta existente no alcanza.
+              Diseñamos e implementamos sistemas para reservas directas, recorridos digitales de renta, pagos y depósitos de seguridad, atención al cliente asistida por IA, automatización de procesos y acceso a vehículos conectados. Cuando las plataformas existentes no responden al modelo operativo, las integramos, ampliamos y automatizamos, o desarrollamos software de renta a la medida.
             </p>
           </div>
 

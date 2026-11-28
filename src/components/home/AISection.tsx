@@ -39,10 +39,10 @@ export function AISection() {
       <div className="container px-4 sm:px-6">
         <div className="max-w-3xl mx-auto text-center mb-12 md:mb-16">
           <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-heading font-bold text-primary mb-4 md:mb-6">
-            AI That Understands Rental Operations.
+            AI Grounded in Your Rental Operation.
           </h2>
           <p className="text-base md:text-lg text-muted-foreground">
-            AI assistants that can interact with business knowledge, rental policies, availability, reservations and customer data — where appropriate integrations exist.
+            Ekilibrium builds AI assistants that can work with your policies, fleet availability, pricing, reservations, and operational workflows—with controlled actions and human escalation when operator judgment is required.
           </p>
         </div>
 

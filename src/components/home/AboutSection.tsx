@@ -25,13 +25,13 @@ export function AboutSection() {
                 </h2>
                 <div className="space-y-4 text-base text-muted-foreground leading-relaxed">
                   <p>
-                    Ekilibrium Technologies was founded to address the unique operational challenges facing independent vehicle rental companies.
+                    Ekilibrium Technologies builds and implements technology for modern rental operations.
                   </p>
                   <p>
-                    The company's approach combines product management experience, business operations knowledge, and hands-on rental industry experience to build technology that actually solves rental operating problems.
+                    Our work brings together more than 15 years of technology and product experience with product management, business operations, and hands-on rental operations. It spans cloud platforms, AI automation, connected vehicle technology, and vertical SaaS development.
                   </p>
                   <p>
-                    Rather than forcing operators to replace working systems, Ekilibrium focuses on integrations, automation, and custom development where existing rental software falls short.
+                    We design and ship systems for direct booking, digital rental journeys, payments and security deposits, AI-assisted customer service, workflow automation, and connected-vehicle access. When existing platforms do not support the operating model, we integrate, extend, and automate the systems already in place—or build custom rental software.
                   </p>
                 </div>
               </div>
@@ -44,7 +44,7 @@ export function AboutSection() {
                   <ul className="space-y-2 text-sm text-foreground">
                     <li>• Product Management</li>
                     <li>• Business Operations</li>
-                    <li>• Technology Integration</li>
+                    <li>• Systems Integration</li>
                     <li>• Rental Operations</li>
                   </ul>
                 </div>
@@ -53,10 +53,10 @@ export function AboutSection() {
                     FOCUS
                   </h4>
                   <ul className="space-y-2 text-sm text-foreground">
-                    <li>• SaaS Platforms</li>
-                    <li>• Cloud Infrastructure</li>
-                    <li>• Automation Systems</li>
-                    <li>• Rental Technology</li>
+                    <li>• Cloud Platforms</li>
+                    <li>• AI Automation</li>
+                    <li>• Connected Vehicles</li>
+                    <li>• Vertical SaaS & Custom Software</li>
                   </ul>
                 </div>
               </div>
