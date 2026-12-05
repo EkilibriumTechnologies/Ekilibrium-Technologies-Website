@@ -8,6 +8,7 @@ export function FooterEs() {
     { name: "Integraciones", href: "#integrations" },
     { name: "Caso de Estudio", href: "#case-study" },
     { name: "Nosotros", href: "#about" },
+    { name: "Consultoría Tecnológica", href: "/technology-consulting" },
     { name: "Contacto", href: "#contact" },
   ];
 

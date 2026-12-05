@@ -3,8 +3,10 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-export function Header() {
+export function Header({ isConsultingPage = false }: { isConsultingPage?: boolean }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const homePath = isConsultingPage ? "/" : "";
+  const auditHref = `${homePath}#contact`;
 
   const navigation = [
     { name: "Solutions", href: "#solutions" },
@@ -13,12 +15,13 @@ export function Header() {
     { name: "Integrations", href: "#integrations" },
     { name: "Case Study", href: "#case-study" },
     { name: "About", href: "#about" },
+    { name: "Technology Consulting", href: "/technology-consulting" },
   ];
 
   return (
     <header className="sticky top-0 z-50 bg-background/95 backdrop-blur border-b border-border">
       <nav className="container px-4 sm:px-6 flex items-center justify-between py-4">
-        <Link href="/" className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 lg:flex-none">
+        <Link href="/" className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 xl:flex-none">
           <img 
             src="/Meditative_Metallic_Logo_Design.png" 
             alt="Ekilibrium Technologies" 
@@ -29,11 +32,12 @@ export function Header() {
           </div>
         </Link>
 
-        <div className="hidden lg:flex items-center gap-6">
+        <div className="hidden xl:flex items-center gap-5">
           {navigation.map((item) => (
             <Link
               key={item.name}
-              href={item.href}
+              href={item.href.startsWith("#") ? homePath + item.href : item.href}
+              aria-current={isConsultingPage && item.href === "/technology-consulting" ? "page" : undefined}
               className="text-sm font-medium text-foreground/80 hover:text-accent transition-colors whitespace-nowrap"
             >
               {item.name}
@@ -47,13 +51,13 @@ export function Header() {
             </Link>
           </div>
           <Button asChild className="bg-accent hover:bg-accent/90 text-white">
-            <Link href="#contact">Book a Rental Tech Audit</Link>
+            <Link href={auditHref}>Book a Rental Tech Audit</Link>
           </Button>
         </div>
 
         <button
           type="button"
-          className="lg:hidden p-2"
+          className="xl:hidden p-2"
           aria-expanded={mobileMenuOpen}
           aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -67,12 +71,13 @@ export function Header() {
       </nav>
 
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-border bg-background">
+        <div className="xl:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-border bg-background">
           <div className="container py-4 flex flex-col gap-4">
             {navigation.map((item) => (
               <Link
                 key={item.name}
-                href={item.href}
+                href={item.href.startsWith("#") ? homePath + item.href : item.href}
+                aria-current={isConsultingPage && item.href === "/technology-consulting" ? "page" : undefined}
                 className="text-base font-medium text-foreground/80 hover:text-accent transition-colors py-2"
                 onClick={() => setMobileMenuOpen(false)}
               >
@@ -92,7 +97,7 @@ export function Header() {
               </Link>
             </div>
             <Button asChild className="bg-accent hover:bg-accent/90 text-white w-full">
-              <Link href="#contact">Book a Rental Tech Audit</Link>
+              <Link href={auditHref} onClick={() => setMobileMenuOpen(false)}>Book a Rental Tech Audit</Link>
             </Button>
           </div>
         </div>

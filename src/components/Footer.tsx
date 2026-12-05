@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-export function Footer() {
+export function Footer({ isConsultingPage = false }: { isConsultingPage?: boolean }) {
   const currentYear = new Date().getFullYear();
 
   const links = [
@@ -10,6 +10,7 @@ export function Footer() {
     { name: "Integrations", href: "#integrations" },
     { name: "Case Study", href: "#case-study" },
     { name: "About", href: "#about" },
+    { name: "Technology Consulting", href: "/technology-consulting" },
     { name: "Contact", href: "#contact" },
   ];
 
@@ -32,7 +33,8 @@ export function Footer() {
               {links.map((link) => (
                 <li key={link.name}>
                   <Link
-                    href={link.href}
+                    href={isConsultingPage && link.href.startsWith("#") ? `/${link.href}` : link.href}
+                    aria-current={isConsultingPage && link.href === "/technology-consulting" ? "page" : undefined}
                     className="text-xs sm:text-sm text-muted-foreground hover:text-accent transition-colors"
                   >
                     {link.name}
