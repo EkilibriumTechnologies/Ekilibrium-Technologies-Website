@@ -13,12 +13,13 @@ export function HeaderEs() {
     { name: "Integraciones", href: "#integrations" },
     { name: "Caso de Estudio", href: "#case-study" },
     { name: "Nosotros", href: "#about" },
+    { name: "Consultoría Tecnológica", href: "/technology-consulting" },
   ];
 
   return (
     <header className="sticky top-0 z-50 bg-background/95 backdrop-blur border-b border-border">
       <nav className="container px-4 sm:px-6 flex items-center justify-between py-4">
-        <Link href="/es" className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 lg:flex-none">
+        <Link href="/es" className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1 xl:flex-none">
           <img 
             src="/Meditative_Metallic_Logo_Design.png" 
             alt="Ekilibrium Technologies" 
@@ -29,7 +30,7 @@ export function HeaderEs() {
           </div>
         </Link>
 
-        <div className="hidden lg:flex items-center gap-6">
+        <div className="hidden xl:flex items-center gap-5">
           {navigation.map((item) => (
             <Link
               key={item.name}
@@ -53,7 +54,7 @@ export function HeaderEs() {
 
         <button
           type="button"
-          className="lg:hidden p-2"
+          className="xl:hidden p-2"
           aria-expanded={mobileMenuOpen}
           aria-label={mobileMenuOpen ? "Cerrar menú" : "Abrir menú"}
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -67,7 +68,7 @@ export function HeaderEs() {
       </nav>
 
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-border bg-background">
+        <div className="xl:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-border bg-background">
           <div className="container py-4 flex flex-col gap-4">
             {navigation.map((item) => (
               <Link
@@ -92,7 +93,7 @@ export function HeaderEs() {
               <span className="text-sm font-medium text-accent">ES</span>
             </div>
             <Button asChild className="bg-accent hover:bg-accent/90 text-white w-full">
-              <Link href="#contact">Evaluación Tecnológica</Link>
+              <Link href="#contact" onClick={() => setMobileMenuOpen(false)}>Evaluación Tecnológica</Link>
             </Button>
           </div>
         </div>
